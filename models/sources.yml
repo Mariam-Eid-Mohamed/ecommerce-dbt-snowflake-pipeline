@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw_data
+    description: "Raw source tables"
+    database: ecommerce_db # replace with your database name
+    schema: raw
+    tables:
+      - name: PRODUCTS
+        description: "Raw product data"
+      - name: PRODUCT_REVIEWS
+        description: "Raw product PRODUCT_REVIEWS"
+      - name: ORDERS
+        description: "Raw orders data"
+      - name: ORDER_ITEMS
+        description: "Raw ORDER_ITEMS data"
+      - name: CUSTOMERS
+        description: "Raw customers data"
